@@ -2,7 +2,7 @@
 <html lang="cs" data-root="./">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EY96SGKG5xXe5La/cObg7hmE7DPE1LGF7tSHZ89RLX4=' 'sha256-J7BNLPy6PwVfpXz0LjCEBZSjUX+k1l/VsQCAl4E6im0=' 'sha256-IfF4gXqaEEgurzhvdkfIlCJGeB3NnepEc4cynGEvIbg=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com https://gateway.umami.is; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EY96SGKG5xXe5La/cObg7hmE7DPE1LGF7tSHZ89RLX4=' 'sha256-J7BNLPy6PwVfpXz0LjCEBZSjUX+k1l/VsQCAl4E6im0=' 'sha256-IfF4gXqaEEgurzhvdkfIlCJGeB3NnepEc4cynGEvIbg=' https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com https://gateway.umami.is https://api.geargrow.sk; manifest-src 'self'; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="Kalkulačka velikosti pro děti – oblečení, obuv, kolo, lyže | GearGrow">
@@ -457,7 +457,7 @@
     <p><strong>Velikosti jsou jen doporučené.</strong> Vycházejí z růstových křivek Světové zdravotnické organizace (WHO) a z vědeckých
       studií o růstu chodidla. Nedokážou však na 100 % předpovědět, jak bude růst právě vaše dítě. Berte je jako pomůcku, ne jako záruku,
       a před koupí porovnejte velikost s tabulkou výrobce.</p>
-    <p id="privacy-intro"><strong>Údaje o dítěti neukládáme.</strong> Vše, co zadáte, se počítá jen ve vašem zařízení a nikam se neodesílá. Návštěvnost stránky měříme anonymně, bez cookies.</p><p class="events-note">Výjimka: anonymně počítáme, kolikrát se použije kalkulačka a sdílení velikostí (přes Umami, bez cookies). Odesílá se jen název události, jazyk a druh vybrané věci, nikdy údaje o dítěti.</p>
+    <p id="privacy-intro"><strong>Bez vašeho souhlasu nic neukládáme ani neodesíláme.</strong> Výpočty probíhají jen ve vašem zařízení. Pokud si zapnete e-mailové připomínky, uložíme jen to, co k nim potřebujeme (podrobnosti dole v části o soukromí). Návštěvnost stránky měříme anonymně, bez cookies.</p><p class="events-note">Výjimka: anonymně počítáme, kolikrát se použije kalkulačka a sdílení velikostí (přes Umami, bez cookies). Odesílá se jen název události, jazyk a druh vybrané věci, nikdy údaje o dítěti.</p>
     <button class="btn" id="intro-ok" type="button">Rozumím, jdeme na to</button>
   </div>
 </dialog>
@@ -724,7 +724,7 @@
         <a href="https://geargrow.cz/velikost-detske-helmy/">Velikost dětské helmy</a>
         <a href="https://geargrow.cz/velikost-detske-obuvi/">Velikost dětské obuvi</a>
         <a href="https://geargrow.cz/velikost-detskeho-obleceni/">Velikosti dětského oblečení</a></p>
-      <p id="privacy-foot">Údaje o dítěti se neukládají ani neodesílají, všechny výpočty probíhají ve vašem zařízení. Návštěvnost stránky měříme anonymně a bez cookies (Cloudflare Web Analytics).</p><p class="events-note">Výjimka: anonymně počítáme, kolikrát se použije kalkulačka a sdílení velikostí (přes Umami, bez cookies). Odesílá se jen název události, jazyk a druh vybrané věci, nikdy údaje o dítěti.</p>
+      <p id="privacy-foot">Bez vašeho souhlasu se nic neukládá ani neodesílá, všechny výpočty probíhají ve vašem zařízení. Výjimkou jsou e-mailové připomínky velikosti obuvi a oblečení, pokud si je zapnete a přihlášení potvrdíte v e-mailu. Provozovatel (správce údajů): Ondrej Čuhák, info@geargrow.sk. Tehdy uložíme: e-mail, čas a znění souhlasu, přezdívku dítěte (pokud ji zadáte), měsíc a rok narození, pohlaví, u obuvi poslední délku chodidla, u oblečení poslední výšku (vždy s datem měření), sledované věci, z nich spočítanou velikost (u obuvi délku stélky), datum další připomínky a záznam o odeslaných e-mailech (druh a datum). Hrudník a pas, pokud je zadáte, použijeme jen k výpočtu velikosti a neukládáme je. Přesné datum narození neukládáme. Když přes odkaz z e-mailu uložíte nové měření, zapíšeme i statistický záznam bez e-mailu, přezdívky a jakékoli vazby na dítě (druh měření, pohlaví, věk v měsících, odhad kalkulačky a naměřená hodnota, počet dní od předchozího měření a měsíc); slouží jen ke kontrole přesnosti kalkulačky a po odhlášení zůstává. Údaje jsou v databázi Cloudflare v EU, e-maily posílá Brevo. Brevo u e-mailů anonymně počítá otevření a kliknutí (bez přiřazení k vaší adrese), odkazy v e-mailech proto vedou přes jeho server. Odkazem „Odhlásit“ v každém e-mailu se vše hned smaže; ponecháme jen nečitelný otisk (hash) adresy, abychom bez nového potvrzení nic neposlali. Nepotvrzené přihlášení smažeme po 7 dnech. Návštěvnost stránky měříme anonymně a bez cookies (Cloudflare Web Analytics).</p><p class="events-note">Výjimka: anonymně počítáme, kolikrát se použije kalkulačka a sdílení velikostí (přes Umami, bez cookies). Odesílá se jen název události, jazyk a druh vybrané věci, nikdy údaje o dítěti.</p>
       <div class="src">
         <span>Zdroje:</span>
         <a href="https://www.who.int/tools/child-growth-standards/standards/length-height-for-age" rel="noopener" target="_blank">WHO růstové standardy (0–5 let)</a>
@@ -2159,7 +2159,7 @@
 <!-- Sharing sizes by link (src/share.js): needs the engine and the calculator above, so it comes last. -->
 <script src="./share-1.2.0.js"></script>
 <!-- E-mail reminders (src/reminder.js, Slovak pages only, off until build.py REMINDER_ENABLED): after share.js. -->
-
+<script src="./reminder-1.3.1.js"></script>
 
 </body>
 </html>
