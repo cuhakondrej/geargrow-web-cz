@@ -28,7 +28,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Dárek ve správné velikosti: velikosti oblečení, obuvi a vybavení pro dítě">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GearGrow","url":"https://geargrow.cz/","inLanguage":"cs"},{"@type":"WebApplication","name":"GearGrow","url":"https://geargrow.cz/","description":"GearGrow spočítá, jakou velikost oblečení, obuvi a sportovního vybavení bude vaše dítě potřebovat v nadcházející sezóně.","inLanguage":"cs","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"CZK"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"GearGrow","url":"https://geargrow.cz/","inLanguage":"cs"},{"@type":"WebApplication","name":"GearGrow","url":"https://geargrow.cz/","description":"GearGrow spočítá, jakou velikost oblečení, obuvi a sportovního vybavení bude vaše dítě potřebovat v nadcházející sezóně.","inLanguage":"cs","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"CZK"}},{"@type":"VideoObject","name":"Jak funguje kalkulačka GearGrow","description":"Jak kalkulačka GearGrow ještě před sezónou spočítá velikost dětského oblečení, obuvi a vybavení na dobu, kdy je dítě bude nosit, abyste mohli nakoupit s předstihem, a jak si zapnout e-mailové připomínky na nové měření.","inLanguage":"cs","thumbnailUrl":"https://geargrow.cz/videa/jak-funguje-kalkulacka.jpg","contentUrl":"https://geargrow.cz/videa/jak-funguje-kalkulacka.mp4","uploadDate":"2026-12-10","duration":"PT78S"}]}</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0c17dc50512742be99204d389310cdfb"}'></script><!-- End Cloudflare Web Analytics -->
 <title>Kalkulačka velikosti pro děti – oblečení, obuv, kolo, lyže | GearGrow</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -492,7 +492,8 @@
     <h1>Jakou velikost bude vaše dítě potřebovat za pár měsíců?</h1>
     <p class="lead">Zadejte výšku a délku chodidla, vyberte, co jdete kupovat a na kdy. GearGrow spočítá velikost podle růstových křivek WHO
       a vědeckých studií, abyste mohli nakoupit ještě před sezónou.</p>
-    
+    <!--VIDEO-OPEN--><p class="hero-video"><button type="button" class="btn video-btn" id="video-open" aria-haspopup="dialog" data-close="Zavřít video">
+      <span class="play" aria-hidden="true"></span><span>Podívejte se, jak funguje kalkulačka <small>1 min</small></span></button></p><!--/VIDEO-OPEN-->
     <p class="hero-guides"><span>Návody:</span>
       <a href="https://geargrow.cz/velikost-detskych-lyzi/">Lyže</a>
       <a href="https://geargrow.cz/velikost-detskych-lyzaku/">Lyžáky</a>
@@ -556,7 +557,7 @@
             <label for="foot">Délka chodidla dnes</label>
             <div class="unit" data-unit="cm"><input id="foot" inputmode="decimal" placeholder="např. 18,5" aria-describedby="foot-hint"></div>
             <span class="hint" id="foot-hint">Potřebné pro obuv, brusle a lyžáky.</span>
-            <details class="how"><summary>Jak změřit?</summary><p>Dítě se postaví na papír, označte patu a nejdelší prst a změřte vzdálenost mezi nimi kolmo, ne šikmo. Změřte obě nohy, rozhoduje delší. Nejlépe odpoledne, kdy je noha největší.</p></details>
+            <details class="how"><summary>Jak změřit?</summary><p>Papír položte ke zdi a o zeď opřete knihu. Dítě se o ni opře patami, k nejdelšímu prstu přiložte druhou knihu a změřte vzdálenost mezi knihami. Změřte obě nohy, rozhoduje delší. Nejlépe odpoledne, kdy je noha nejdelší.</p></details>
           </div>
           <div class="field" id="weight-field">
             <label for="weight">Hmotnost <span class="hint">– nepovinné</span></label>
@@ -674,7 +675,10 @@
           Světové zdravotnické organizace (WHO) a z vědeckých studií o růstu dětí. Výsledek je vždy rozsah, ne jedno číslo,
           protože děti nerostou úplně pravidelně. Když je dítě na hranici dvou velikostí, ukážeme obě.</p>
       </div>
-      
+      <!--VIDEO-HOME--><figure class="video">
+        <video controls preload="none" playsinline width="1280" height="720" poster="/videa/jak-funguje-kalkulacka.jpg" aria-label="Jak funguje kalkulačka GearGrow"><source src="/videa/jak-funguje-kalkulacka.mp4" type="video/mp4"></video>
+        <figcaption>Videonávod: Jak funguje kalkulačka GearGrow · 78 s · s titulky</figcaption>
+      </figure><!--/VIDEO-HOME-->
       <div class="cols3">
         <div class="panel method">
           <span class="k">Výška</span>
@@ -2153,7 +2157,9 @@
 })();
 </script>
 <!-- Sharing sizes by link (src/share.js): needs the engine and the calculator above, so it comes last. -->
-<script src="./share-1.1.0.js"></script>
+<script src="./share-1.2.0.js"></script>
+<!-- E-mail reminders (src/reminder.js, Slovak pages only, off until build.py REMINDER_ENABLED): after share.js. -->
+
 
 </body>
 </html>
