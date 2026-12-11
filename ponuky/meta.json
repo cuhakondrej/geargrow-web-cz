@@ -14,25 +14,25 @@
   "kkboty": {
    "name": "KKboty.cz",
    "net": "dognet",
-   "products": 2314,
-   "withInsole": 1630
+   "products": 2313,
+   "withInsole": 1628
   },
   "coolboty": {
    "name": "CoolBoty.cz",
    "net": "ehub",
-   "products": 1514,
+   "products": 1293,
    "withInsole": 434
   },
   "naboso": {
    "name": "NaBOSo.cz",
    "net": "ehub",
-   "products": 475,
-   "withInsole": 462
+   "products": 474,
+   "withInsole": 461
   },
   "olsakovi": {
    "name": "Olšákovi.cz",
    "net": "dognet",
-   "products": 4091,
+   "products": 4090,
    "withInsole": 0
   },
   "barefootboty": {
@@ -187,13 +187,13 @@
     }
    },
    "coolboty": {
-    "products": 126,
+    "products": 125,
     "barefoot": 0,
     "withInsole": 104,
     "gender": {
      "F": 9,
      "M": 19,
-     "-": 98
+     "-": 97
     }
    },
    "humanic_cz": {
@@ -334,11 +334,11 @@
     }
    },
    "kkboty": {
-    "products": 46,
+    "products": 47,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "-": 46
+     "-": 47
     }
    }
   },
@@ -466,13 +466,13 @@
     }
    },
    "olsakovi": {
-    "products": 258,
+    "products": 257,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
      "F": 60,
      "M": 187,
-     "-": 11
+     "-": 10
     }
    }
   },
@@ -509,14 +509,14 @@
     }
    },
    "coolboty": {
-    "products": 311,
+    "products": 220,
     "barefoot": 16,
     "withInsole": 26,
     "gender": {
-     "F": 106,
-     "M": 149,
+     "F": 67,
+     "M": 99,
      "U": 1,
-     "-": 55
+     "-": 53
     }
    },
    "humanic_cz": {
@@ -538,12 +538,12 @@
     }
    },
    "naboso": {
-    "products": 21,
-    "barefoot": 21,
-    "withInsole": 21,
+    "products": 22,
+    "barefoot": 22,
+    "withInsole": 22,
     "gender": {
      "F": 8,
-     "U": 13
+     "U": 14
     }
    }
   },
@@ -724,13 +724,13 @@
     }
    },
    "coolboty": {
-    "products": 342,
+    "products": 304,
     "barefoot": 13,
     "withInsole": 86,
     "gender": {
-     "F": 95,
-     "M": 85,
-     "-": 162
+     "F": 73,
+     "M": 72,
+     "-": 159
     }
    },
    "humanic_cz": {
@@ -857,14 +857,14 @@
     }
    },
    "coolboty": {
-    "products": 550,
-    "barefoot": 77,
+    "products": 461,
+    "barefoot": 76,
     "withInsole": 128,
     "gender": {
-     "F": 88,
-     "M": 92,
+     "F": 62,
+     "M": 67,
      "U": 3,
-     "-": 367
+     "-": 329
     }
    },
    "humanic_cz": {
@@ -1114,11 +1114,11 @@
     }
    },
    "coolboty": {
-    "products": 151,
+    "products": 149,
     "barefoot": 13,
     "withInsole": 72,
     "gender": {
-     "F": 13,
+     "F": 11,
      "M": 19,
      "U": 2,
      "-": 117
@@ -1135,23 +1135,23 @@
     }
    },
    "kkboty": {
-    "products": 348,
+    "products": 346,
     "barefoot": 162,
-    "withInsole": 336,
+    "withInsole": 334,
     "gender": {
-     "F": 80,
+     "F": 79,
      "M": 38,
      "U": 9,
-     "-": 221
+     "-": 220
     }
    },
    "naboso": {
-    "products": 79,
-    "barefoot": 79,
-    "withInsole": 79,
+    "products": 77,
+    "barefoot": 77,
+    "withInsole": 77,
     "gender": {
      "F": 11,
-     "U": 68
+     "U": 66
     }
    }
   }
