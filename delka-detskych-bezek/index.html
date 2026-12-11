@@ -2,7 +2,7 @@
 <html lang="cs" data-root="../">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EY96SGKG5xXe5La/cObg7hmE7DPE1LGF7tSHZ89RLX4=' 'sha256-J7BNLPy6PwVfpXz0LjCEBZSjUX+k1l/VsQCAl4E6im0=' 'sha256-K2oi092cD+Z/95UF9mKxDqj6aCLUTFIXbVGLthUEfLQ=' https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://8a.pl https://cdn.myshoptet.com https://humanic.net https://i00.eu https://www.boty-dux.cz https://www.coolboty.cz; font-src 'self'; connect-src 'self' https://cloudflareinsights.com https://gateway.umami.is https://api.geargrow.sk; manifest-src 'self'; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-EY96SGKG5xXe5La/cObg7hmE7DPE1LGF7tSHZ89RLX4=' 'sha256-J7BNLPy6PwVfpXz0LjCEBZSjUX+k1l/VsQCAl4E6im0=' 'sha256-NqK57+v3B4nOj55S6tZVk5Hv8voDVZqs3rZQKRUw0Eo=' https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://8a.pl https://cdn.myshoptet.com https://humanic.net https://i00.eu https://jozanekcz.s33.cdn-upgates.com https://www.boty-dux.cz https://www.coolboty.cz; font-src 'self'; connect-src 'self' https://cloudflareinsights.com https://gateway.umami.is https://api.geargrow.sk; manifest-src 'self'; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="Jak dlouhé běžky pro dítě? Tabulka délky podle výšky | GearGrow">
@@ -452,7 +452,7 @@
   <div class="intro-tape" aria-hidden="true"></div>
   <div class="intro-body" data-nosnippet>
     <h2 id="intro-title">Vítejte na GearGrow</h2>
-<p class="intro-news"><strong>Novinka: srovnávač cen bot.</strong> U dětské obuvi teď pod výsledkem najdete boty z partnerských e-shopů ve správné velikosti podle délky stélky. Seřadit si je můžete podle toho, jak sedí, nebo od nejlevnějších.</p>    <p><strong>K čemu stránka slouží:</strong> pomáhá rodičům určit, jakou velikost oblečení, obuvi a sportovního vybavení bude dítě
+<p class="intro-news"><strong>Novinka: srovnávač cen.</strong> Pod výsledkem teď najdete boty, oblečení, čepice, cyklistické přilby a rukavice z partnerských e-shopů ve velikosti, kterou kalkulačka spočítala. Seřadit si je můžete podle toho, jak sedí, nebo od nejlevnějších.</p>    <p><strong>K čemu stránka slouží:</strong> pomáhá rodičům určit, jakou velikost oblečení, obuvi a sportovního vybavení bude dítě
       potřebovat v nadcházející sezóně, aby mohli nakoupit s předstihem a případně ušetřit.</p>
     <p><strong>Velikosti jsou jen doporučené.</strong> Vycházejí z růstových křivek Světové zdravotnické organizace (WHO) a z vědeckých
       studií o růstu chodidla. Nedokážou však na 100 % předpovědět, jak bude růst právě vaše dítě. Berte je jako pomůcku, ne jako záruku,
@@ -2060,24 +2060,42 @@
   });
 
   /*OFFERS*/
-  // Offers of partner shops in the computed size (site/feeds/build_offers.py makes /ponuky/<item>.json).
-  // With an inner length (insole) from the shop a model is matched by centimetres, otherwise by the EU number.
-  var OFFER_ITEMS = { zimna_obuv: 1, tenisky: 1, gumaky: 1, sandale: 1, papuce: 1, prve_topanky: 1, turisticka_obuv: 1 };
+  // Offers of Czech partner shops in the computed size (site/feeds/build_offers.py makes /ponuky/<item>.json, prices
+  // in CZK). This file replaces the Slovak /*OFFERS*/ block of page.html on geargrow.cz (build.py, OFFERS_ENABLED).
+  // How a size is matched depends on how the item is sized (KIND in build_offers.py):
+  //   foot    by the inner length (insole) in millimetres when the shop gives it, otherwise by the EU number
+  //   height  clothes in height sizes: "122" is for children up to 122 cm, "116-122" for 110 to 122 cm
+  //   head    head circumference in cm: "52" (± 1 cm) or "50-52"
+  //   number  glove sizes, the number the calculator recommends
+  var OFFER_KIND = {
+    zimna_obuv: "foot", tenisky: "foot", gumaky: "foot", sandale: "foot", papuce: "foot", prve_topanky: "foot",
+    turisticka_obuv: "foot", obuv_do_vody: "foot",
+    zimna_bunda: "height", prechodna_bunda: "height", softshell_bunda: "height", nepremokava_bunda: "height",
+    lyziarska_bunda: "height", mikina: "height", teplaky: "height", nohavice: "height", tricko: "height",
+    leginy: "height", pyzamo: "height", lyziarske_nohavice: "height", softshell_nohavice: "height",
+    kombineza: "height", kombineza_babatko: "height", body_dupacky: "height", termopradlo: "height",
+    plavky: "height", futbalovy_dres: "height",
+    ciapka: "head", ciapka_babatko: "head", prilba_bicykel: "head",
+    rukavice: "number", lyziarske_rukavice: "number"
+  };
   var OFFER_LINKS = { ehub: "https://ehub.cz/system/scripts/click.php?", dognet: "https://go.dognet.com/?" };
   var offerData = {}, offerSeq = 0, offerPrefs = { sort: "fit", barefoot: false };
+  function offerNums(label) {
+    return (String(label).match(/\d+(?:[,.]\d)?/g) || []).map(function (x) { return parseFloat(x.replace(",", ".")); });
+  }
   function offerSizes(label) {
-    var s = String(label).replace(/\u2013/g, "-");
-    var nums = (s.match(/\d+(?:[,.]\d)?/g) || []).map(function (x) { return parseFloat(x.replace(",", ".")); });
+    var s = String(label).replace(/–/g, "-"), nums = offerNums(s);
     if (nums.length === 2 && /[-\/]/.test(s) && nums[1] - nums[0] > 0 && nums[1] - nums[0] <= 3) {
       var out = []; for (var k = nums[0]; k <= nums[1]; k++) out.push(k); return out;
     }
     return nums.slice(0, 1);
   }
   function euro(x) {
-    // Czech crowns: whole crowns without decimals, thousands split by a non-breaking space ("1 299 Kč")
+    // Czech crowns: whole crowns without decimals, thousands split by a non-breaking space ("1 299 Kč")
     var s = x % 1 ? x.toFixed(2).replace(".", ",") : String(Math.round(x));
-    return s.replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") + "\u00a0Kč";
+    return s.replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " Kč";
   }
+  function cm(x) { return String(Math.round(x * 10) / 10).replace(".", ","); }
   function offerShop(d, id) {
     // only shops described in the same file, on a plain host, with the network's own link
     var sh = d.shops && d.shops[id];
@@ -2091,13 +2109,40 @@
       sh.link + encodeURIComponent(url) + "&d1=" + encodeURIComponent(itemId) :
       sh.link + "&data1=" + encodeURIComponent(itemId) + "&desturl=" + encodeURIComponent(url);
   }
-  function offerPick(p, need, eu) {
+  // What the calculator's result asks for, by the kind of item; null when the result has no such measure.
+  function offerNeed(kind, r) {
+    var m = r.measure;
+    if (kind === "foot") {
+      return m && m.innerLength ? { mm: Math.round(m.innerLength * 10),
+        eu: parseFloat(String(r.primary).replace(/[^\d,.]/g, "").replace(",", ".")) } : null;
+    }
+    if (kind === "height") return m && m.kind === "height" && m.high ? { h: m.high } : null;
+    if (kind === "head") return m && m.kind === "head" && m.value ? { c: m.value } : null;
+    var nums = [r.primary].concat(r.alternatives || []).map(function (x) { return offerNums(x)[0]; })
+      .filter(function (x) { return typeof x === "number"; });
+    return nums.length ? { n: nums } : null;
+  }
+  // The size of model p that fits best: { v: the size, gap: how far from the need (smaller is better), ins: matched
+  // by the insole }; null when no size fits.
+  function offerPick(kind, p, need) {
     var best = null;
     p.v.forEach(function (v) {
-      if (v[3]) {
-        // insole at least as long as needed, at most 1 cm more (more room than that makes the child trip)
-        if (v[3] >= need && v[3] <= need + 10 && (!best || !best.ins || v[3] < best.v[3])) best = { v: v, ins: true };
-      } else if (!best && offerSizes(v[0]).indexOf(eu) >= 0) best = { v: v, ins: false };
+      var nums = offerNums(v[0]), gap = null, ins = false;
+      if (kind === "foot") {
+        if (v[3]) {
+          // insole at least as long as needed, at most 1 cm more (more room than that makes the child trip)
+          if (v[3] >= need.mm && v[3] <= need.mm + 10) { gap = v[3] - need.mm; ins = true; }
+        } else if (offerSizes(v[0]).indexOf(need.eu) >= 0) gap = 1e6;
+      } else if (kind === "height") {
+        // "122": up to 122 cm and at most 8 cm more than the child will be; "116-122": from 110 to 122 cm
+        var hi = nums[nums.length - 1];
+        if (nums.length === 1 && hi >= need.h && hi - need.h < 8) gap = hi - need.h;
+        else if (nums.length === 2 && nums[0] - 6 < need.h && need.h <= hi) gap = hi - need.h;
+      } else if (kind === "head") {
+        if (nums.length === 1 && Math.abs(nums[0] - need.c) <= 1) gap = Math.abs(nums[0] - need.c);
+        else if (nums.length === 2 && nums[0] - 0.5 <= need.c && need.c <= nums[1] + 0.5) gap = nums[1] - nums[0];
+      } else if (nums.length === 1 && need.n.indexOf(nums[0]) >= 0) gap = need.n.indexOf(nums[0]);
+      if (gap !== null && (!best || (ins && !best.ins) || (ins === best.ins && gap < best.gap))) best = { v: v, gap: gap, ins: ins };
     });
     return best;
   }
@@ -2112,9 +2157,45 @@
     if (d === 0) return "<small>skladem</small>";
     return d > 0 ? '<small class="later">do ' + d + plural(d, " dne", " dnů", " dnů") + "</small>" : "";
   }
+  // The sentence on the order of the list, by the kind of item.
+  function orderText(kind, need) {
+    var rest = "u stejně sedících nejdřív zboží skladem, potom od nejlevnějšího; " +
+      "seřadit je můžete i od nejlevnějších. Za pořadí obchody neplatí.";
+    if (kind === "foot") {
+      return "Doporučené pořadí: nejdřív ty, jejichž stélka je nejblíže potřebné délce, potom ty, které sedí jen podle " +
+        "čísla EU; " + rest;
+    }
+    if (kind === "height") {
+      return "Doporučené pořadí: nejdřív velikosti nejbližší výšce, kterou dítě v termínu bude mít (asi " + cm(need.h) +
+        " cm); " + rest;
+    }
+    if (kind === "head") {
+      return "Doporučené pořadí: nejdřív velikosti nejbližší obvodu hlavy v termínu (asi " + cm(need.c) + " cm); " + rest;
+    }
+    return "Velikosti rukavic se mezi značkami liší, před koupí je porovnejte s tabulkou výrobce. Doporučené pořadí: " +
+      "nejdřív zboží skladem, potom od nejlevnějšího; seřadit je můžete i od nejlevnějších. Za pořadí obchody neplatí.";
+  }
+  // The size of a card ("vel. 116–122", "obvod 50–52 cm") and the note on how it fits.
+  function sizeText(kind, label) {
+    var s = esc(String(label).replace(/^EUR\s*/, "").replace(/-/g, "–"));
+    return kind === "head" ? "obvod " + s + " cm" : "vel. " + s;
+  }
+  function fitText(kind, m) {
+    if (kind === "foot") {
+      return m.ins ? '<span class="o-fit">stélka ' + esc((m.v[3] / 10).toFixed(1).replace(".", ",")) + " cm ✓</span>" :
+        "<span>podle čísla EU</span>";
+    }
+    if (kind === "height") {
+      var nums = offerNums(m.v[0]);
+      return '<span class="o-fit">pro výšku do ' + nums[nums.length - 1] + " cm ✓</span>";
+    }
+    return "";
+  }
   function renderOffers(itemId, r, sample, sex) {
-    if (LANG !== "sk" || sample || !OFFER_ITEMS[itemId] || !r.measure || !r.measure.innerLength) return;
-    var need = Math.round(r.measure.innerLength * 10), eu = parseFloat(String(r.primary).replace(/[^\d,.]/g, "").replace(",", "."));
+    var kind = OFFER_KIND[itemId];
+    if (LANG !== "sk" || sample || !kind) return;
+    var need = offerNeed(kind, r);
+    if (!need) return;
     var want = SEX_G[sex] || "", seq = ++offerSeq;
     var load = offerData[itemId] ? Promise.resolve(offerData[itemId]) :
       fetch("/ponuky/" + itemId + ".json").then(function (res) { if (!res.ok) throw new Error(res.status); return res.json(); })
@@ -2126,15 +2207,15 @@
         var g = p.g === "F" || p.g === "M" || p.g === "U" ? p.g : "";
         // never a model the shop marks for the other sex; one it says nothing about only on request
         if (want && g && g !== want && g !== "U") return;
-        var sh = offerShop(d, p.s), m = sh && offerPick(p, need, eu);
+        var sh = offerShop(d, p.s), m = sh && offerPick(kind, p, need);
         if (!m || !/^\/[^\s"'<>]*$/.test(String(m.v[4]))) return;
         (want && !g ? unknown : hits).push({ p: p, m: m, sh: sh, g: g });
       });
       if (!hits.length && !unknown.length) return;
-      // The order: the best size fit first, that is the insole closest above the length needed (models matched only by
-      // the EU number come after every model with a known insole), then in stock, then the cheapest.
+      // The order: the best size fit first (for shoes the insole closest above the length needed; models matched only
+      // by the EU number come after every model with a known insole), then in stock, then the cheapest.
       // No shop pays for its place.
-      var fitGap = function (h) { return h.m.ins ? h.m.v[3] - need : 1e6; };
+      var fitGap = function (h) { return h.m.gap; };
       var order = function (a, b) { return (fitGap(a) - fitGap(b)) || (stockRank(b.m.v[2]) - stockRank(a.m.v[2])) || (a.m.v[1] - b.m.v[1]); };
       hits.sort(order); unknown.sort(order);
       // the shops named in the heading are those whose models are listed now (not the ones behind the button)
@@ -2149,9 +2230,7 @@
         '<p class="offers-sub">' + (hits.length ? hits.length + plural(hits.length, " model", " modely", " modelů") +
           (names.length > 1 ? " z obchodů " + esc(names.join(", ")) : "") + ". " : "") +
         (who ? "Jen modely, které obchod označil jako " + (want === "M" ? "chlapecké" : "dívčí") + " nebo unisex. " : "") +
-        "Doporučené pořadí: nejdřív ty, jejichž stélka je nejblíže potřebné délce, potom ty, které sedí jen podle " +
-        "čísla EU; u stejně sedících nejdřív zboží skladem, potom od nejlevnějšího; " +
-        "seřadit je můžete i od nejlevnějších. Za pořadí obchody neplatí.</p>" +
+        orderText(kind, need) + "</p>" +
         (hits.length ? "" : '<p class="offers-empty">V této velikosti obchody neuvádějí žádný ' +
           (want === "M" ? "chlapecký" : "dívčí") + " ani unisex model.</p>") +
         '<div class="offers-list"></div>' +
@@ -2159,7 +2238,7 @@
         "Ceny a dostupnost k " + esc(d.updated.split("-").reverse().map(Number).join(". ")) + ", aktuální jsou v obchodě.</p>";
       var list = box.querySelector(".offers-list"), pool = hits.slice(), view = [], shown = 0;
       // The parent's chosen order lives in offerPrefs, so it survives a new result. There is no stock filter on purpose:
-      // LittleShoes does not state stock, so "in stock only" would drop the whole shop although it has the goods.
+      // some shops do not state stock, so "in stock only" would drop a whole shop although it has the goods.
       var byPrice = function (a, b) { return (a.m.v[1] - b.m.v[1]) || (fitGap(a) - fitGap(b)); };
       function card(h) {
         var v = h.m.v, sh = h.sh, img = String(h.p.i || "");
@@ -2169,10 +2248,9 @@
         a.target = "_blank";
         a.rel = "sponsored nofollow noopener";
         a.innerHTML = (/^\/[^\s"'<>]*$/.test(img) ? '<img src="' + esc("https://" + sh.img + img) + '" alt="" loading="lazy" width="64" height="64">' : "<span></span>") +
-          '<div><div class="o-name">' + esc(h.p.n) + '</div><div class="o-meta"><span>' + esc(sh.name) + "</span><span>vel. " + esc(String(v[0]).replace(/^EUR\s*/, "")) + "</span>" +
+          '<div><div class="o-name">' + esc(h.p.n) + '</div><div class="o-meta"><span>' + esc(sh.name) + "</span><span>" + sizeText(kind, v[0]) + "</span>" +
           '<span class="o-sex' + (h.g ? "" : " none") + '">' + G_TEXT[h.g] + "</span>" +
-          (h.p.f === 1 ? '<span class="o-bf">barefoot</span>' : "") +
-          (h.m.ins ? '<span class="o-fit">stélka ' + esc((v[3] / 10).toFixed(1).replace(".", ",")) + " cm ✓</span>" : "<span>podle čísla EU</span>") +
+          (h.p.f === 1 ? '<span class="o-bf">barefoot</span>' : "") + fitText(kind, h.m) +
           "</div></div>" + '<div class="o-price">' + esc(euro(v[1])) + stockText(v[2]) + "</div>";
         return a;
       }
@@ -2248,7 +2326,7 @@
       // a short note near the top of the result, so the offers far below are not missed
       var hint = document.createElement("p");
       hint.className = "offers-hint";
-      hint.innerHTML = "<strong>Novinka:</strong> pod výsledkem najdete i srovnávač cen bot v této velikosti." +
+      hint.innerHTML = "<strong>Novinka:</strong> pod výsledkem najdete i srovnávač cen v této velikosti." +
         '<button type="button">Prohlédnout nabídky ↓</button>';
       hint.querySelector("button").addEventListener("click", function () { box.scrollIntoView({ behavior: "smooth", block: "start" }); });
       var line = result.querySelector(".sex-line");
