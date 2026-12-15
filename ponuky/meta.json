@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "currency": "CZK",
  "imgHosts": [
   "8a.pl",
@@ -14,8 +14,8 @@
   "kkboty": {
    "name": "KKboty.cz",
    "net": "dognet",
-   "products": 2300,
-   "withInsole": 1620
+   "products": 2299,
+   "withInsole": 1619
   },
   "coolboty": {
    "name": "CoolBoty.cz",
@@ -32,7 +32,7 @@
   "olsakovi": {
    "name": "Olšákovi.cz",
    "net": "dognet",
-   "products": 4085,
+   "products": 4082,
    "withInsole": 0
   },
   "barefootboty": {
@@ -50,7 +50,7 @@
   "8a": {
    "name": "8a.cz",
    "net": "ehub",
-   "products": 710,
+   "products": 705,
    "withInsole": 0
   },
   "humanic_cz": {
@@ -102,12 +102,12 @@
   },
   "ciapka": {
    "8a": {
-    "products": 25,
+    "products": 27,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 3,
-     "-": 22
+     "F": 4,
+     "-": 23
     }
    },
    "kkboty": {
@@ -131,12 +131,12 @@
   },
   "ciapka_babatko": {
    "8a": {
-    "products": 25,
+    "products": 27,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 3,
-     "-": 22
+     "F": 4,
+     "-": 23
     }
    },
    "kkboty": {
@@ -237,11 +237,11 @@
   },
   "kombineza": {
    "8a": {
-    "products": 55,
+    "products": 54,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 6,
+     "F": 5,
      "-": 49
     }
    },
@@ -266,11 +266,11 @@
   },
   "kombineza_babatko": {
    "8a": {
-    "products": 55,
+    "products": 54,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 6,
+     "F": 5,
      "-": 49
     }
    },
@@ -363,13 +363,13 @@
   },
   "mikina": {
    "8a": {
-    "products": 121,
+    "products": 118,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 22,
-     "M": 3,
-     "-": 96
+     "F": 21,
+     "M": 2,
+     "-": 95
     }
    },
    "cistytriko": {
@@ -400,11 +400,11 @@
     }
    },
    "olsakovi": {
-    "products": 506,
+    "products": 505,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 237,
+     "F": 236,
      "M": 255,
      "-": 14
     }
@@ -432,13 +432,13 @@
   },
   "nohavice": {
    "8a": {
-    "products": 90,
+    "products": 89,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
      "F": 11,
      "M": 6,
-     "-": 73
+     "-": 72
     }
    },
    "cistytriko": {
@@ -666,11 +666,11 @@
   },
   "pyzamo": {
    "olsakovi": {
-    "products": 494,
+    "products": 492,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 254,
+     "F": 252,
      "M": 236,
      "-": 4
     }
@@ -697,12 +697,12 @@
   },
   "sandale": {
    "8a": {
-    "products": 58,
+    "products": 54,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
      "F": 10,
-     "-": 48
+     "-": 44
     }
    },
    "barefootboty": {
@@ -1013,11 +1013,11 @@
   },
   "turisticka_obuv": {
    "8a": {
-    "products": 105,
+    "products": 106,
     "barefoot": 4,
     "withInsole": 0,
     "gender": {
-     "F": 8,
+     "F": 9,
      "M": 1,
      "-": 96
     }
@@ -1135,14 +1135,14 @@
     }
    },
    "kkboty": {
-    "products": 340,
-    "barefoot": 159,
-    "withInsole": 327,
+    "products": 339,
+    "barefoot": 158,
+    "withInsole": 326,
     "gender": {
      "F": 78,
      "M": 38,
      "U": 9,
-     "-": 215
+     "-": 214
     }
    },
    "naboso": {
