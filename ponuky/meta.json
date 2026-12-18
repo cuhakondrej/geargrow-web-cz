@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "currency": "CZK",
  "imgHosts": [
   "8a.pl",
@@ -14,8 +14,8 @@
   "kkboty": {
    "name": "KKboty.cz",
    "net": "dognet",
-   "products": 2286,
-   "withInsole": 1615
+   "products": 2289,
+   "withInsole": 1618
   },
   "coolboty": {
    "name": "CoolBoty.cz",
@@ -26,13 +26,13 @@
   "naboso": {
    "name": "NaBOSo.cz",
    "net": "ehub",
-   "products": 473,
-   "withInsole": 460
+   "products": 472,
+   "withInsole": 459
   },
   "olsakovi": {
    "name": "Olšákovi.cz",
    "net": "dognet",
-   "products": 4083,
+   "products": 4078,
    "withInsole": 0
   },
   "barefootboty": {
@@ -50,19 +50,19 @@
   "8a": {
    "name": "8a.cz",
    "net": "ehub",
-   "products": 693,
+   "products": 688,
    "withInsole": 0
   },
   "humanic_cz": {
    "name": "Humanic.net",
    "net": "dognet",
-   "products": 831,
+   "products": 833,
    "withInsole": 0
   },
   "jozanek": {
    "name": "Jožánek.cz",
    "net": "dognet",
-   "products": 144,
+   "products": 143,
    "withInsole": 0
   },
   "cistytriko": {
@@ -74,8 +74,14 @@
   "pidilidi_cz": {
    "name": "Pidilidi.cz",
    "net": "ehub",
-   "products": 2016,
+   "products": 2015,
    "withInsole": 357
+  },
+  "littleshoes_cz": {
+   "name": "LittleShoes.cz",
+   "net": "ehub",
+   "products": 1276,
+   "withInsole": 1260
   }
  },
  "items": {
@@ -122,25 +128,25 @@
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 3,
-     "-": 21
+     "F": 2,
+     "-": 22
     }
    },
    "kkboty": {
-    "products": 96,
+    "products": 95,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "-": 96
+     "-": 95
     }
    },
    "olsakovi": {
-    "products": 532,
+    "products": 530,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 221,
-     "M": 284,
+     "F": 220,
+     "M": 283,
      "-": 27
     }
    },
@@ -160,25 +166,25 @@
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 3,
-     "-": 21
+     "F": 2,
+     "-": 22
     }
    },
    "kkboty": {
-    "products": 96,
+    "products": 95,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "-": 96
+     "-": 95
     }
    },
    "olsakovi": {
-    "products": 532,
+    "products": 530,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 221,
-     "M": 284,
+     "F": 220,
+     "M": 283,
      "-": 27
     }
    },
@@ -249,6 +255,16 @@
      "-": 45
     }
    },
+   "littleshoes_cz": {
+    "products": 75,
+    "barefoot": 75,
+    "withInsole": 75,
+    "gender": {
+     "F": 33,
+     "M": 25,
+     "U": 17
+    }
+   },
    "naboso": {
     "products": 24,
     "barefoot": 24,
@@ -281,21 +297,21 @@
   },
   "kombineza": {
    "8a": {
-    "products": 53,
+    "products": 51,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
      "F": 5,
-     "-": 48
+     "-": 46
     }
    },
    "kkboty": {
-    "products": 34,
+    "products": 35,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
      "F": 13,
-     "M": 21
+     "M": 22
     }
    },
    "olsakovi": {
@@ -320,21 +336,21 @@
   },
   "kombineza_babatko": {
    "8a": {
-    "products": 53,
+    "products": 51,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
      "F": 5,
-     "-": 48
+     "-": 46
     }
    },
    "kkboty": {
-    "products": 34,
+    "products": 35,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
      "F": 13,
-     "M": 21
+     "M": 22
     }
    },
    "olsakovi": {
@@ -479,12 +495,20 @@
      "-": 41
     }
    },
-   "olsakovi": {
-    "products": 504,
+   "littleshoes_cz": {
+    "products": 2,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 235,
+     "-": 2
+    }
+   },
+   "olsakovi": {
+    "products": 503,
+    "barefoot": 0,
+    "withInsole": 0,
+    "gender": {
+     "F": 234,
      "M": 255,
      "-": 14
     }
@@ -522,13 +546,13 @@
   },
   "nohavice": {
    "8a": {
-    "products": 89,
+    "products": 90,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
      "F": 11,
      "M": 6,
-     "-": 72
+     "-": 73
     }
    },
    "cistytriko": {
@@ -628,13 +652,23 @@
     }
    },
    "kkboty": {
-    "products": 267,
-    "barefoot": 115,
-    "withInsole": 262,
+    "products": 268,
+    "barefoot": 116,
+    "withInsole": 263,
     "gender": {
      "F": 72,
      "M": 59,
-     "-": 136
+     "-": 137
+    }
+   },
+   "littleshoes_cz": {
+    "products": 125,
+    "barefoot": 125,
+    "withInsole": 125,
+    "gender": {
+     "F": 59,
+     "M": 50,
+     "U": 16
     }
    },
    "naboso": {
@@ -666,6 +700,14 @@
      "F": 11,
      "M": 3,
      "-": 17
+    }
+   },
+   "littleshoes_cz": {
+    "products": 9,
+    "barefoot": 0,
+    "withInsole": 0,
+    "gender": {
+     "-": 9
     }
    },
    "olsakovi": {
@@ -780,6 +822,16 @@
      "F": 6,
      "M": 2,
      "-": 38
+    }
+   },
+   "littleshoes_cz": {
+    "products": 199,
+    "barefoot": 199,
+    "withInsole": 199,
+    "gender": {
+     "F": 93,
+     "M": 49,
+     "U": 57
     }
    },
    "naboso": {
@@ -902,6 +954,16 @@
      "-": 59
     }
    },
+   "littleshoes_cz": {
+    "products": 86,
+    "barefoot": 86,
+    "withInsole": 86,
+    "gender": {
+     "F": 54,
+     "M": 21,
+     "U": 11
+    }
+   },
    "naboso": {
     "products": 55,
     "barefoot": 55,
@@ -974,6 +1036,14 @@
      "-": 32
     }
    },
+   "littleshoes_cz": {
+    "products": 3,
+    "barefoot": 0,
+    "withInsole": 0,
+    "gender": {
+     "-": 3
+    }
+   },
    "olsakovi": {
     "products": 40,
     "barefoot": 0,
@@ -1004,14 +1074,6 @@
    }
   },
   "tenisky": {
-   "8a": {
-    "products": 1,
-    "barefoot": 0,
-    "withInsole": 0,
-    "gender": {
-     "-": 1
-    }
-   },
    "barefootboty": {
     "products": 127,
     "barefoot": 127,
@@ -1035,24 +1097,34 @@
     }
    },
    "humanic_cz": {
-    "products": 412,
+    "products": 413,
     "barefoot": 5,
     "withInsole": 0,
     "gender": {
      "F": 9,
      "M": 4,
-     "-": 399
+     "-": 400
     }
    },
    "kkboty": {
-    "products": 834,
-    "barefoot": 569,
-    "withInsole": 798,
+    "products": 835,
+    "barefoot": 570,
+    "withInsole": 799,
     "gender": {
      "F": 115,
      "M": 114,
      "U": 18,
-     "-": 587
+     "-": 588
+    }
+   },
+   "littleshoes_cz": {
+    "products": 531,
+    "barefoot": 531,
+    "withInsole": 531,
+    "gender": {
+     "F": 241,
+     "M": 191,
+     "U": 99
     }
    },
    "naboso": {
@@ -1094,11 +1166,11 @@
     }
    },
    "jozanek": {
-    "products": 15,
+    "products": 14,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "-": 15
+     "-": 14
     }
    },
    "kkboty": {
@@ -1179,6 +1251,14 @@
      "-": 14
     }
    },
+   "littleshoes_cz": {
+    "products": 2,
+    "barefoot": 0,
+    "withInsole": 0,
+    "gender": {
+     "-": 2
+    }
+   },
    "naboso": {
     "products": 4,
     "barefoot": 0,
@@ -1210,13 +1290,13 @@
   },
   "turisticka_obuv": {
    "8a": {
-    "products": 105,
+    "products": 104,
     "barefoot": 4,
     "withInsole": 0,
     "gender": {
      "F": 9,
      "M": 1,
-     "-": 95
+     "-": 94
     }
    },
    "coolboty": {
@@ -1331,42 +1411,52 @@
     }
    },
    "humanic_cz": {
-    "products": 96,
+    "products": 97,
     "barefoot": 9,
     "withInsole": 0,
     "gender": {
      "F": 4,
      "M": 2,
-     "-": 90
+     "-": 91
     }
    },
    "kkboty": {
-    "products": 342,
-    "barefoot": 157,
-    "withInsole": 330,
+    "products": 343,
+    "barefoot": 158,
+    "withInsole": 331,
     "gender": {
      "F": 80,
      "M": 38,
      "U": 10,
-     "-": 214
+     "-": 215
+    }
+   },
+   "littleshoes_cz": {
+    "products": 244,
+    "barefoot": 244,
+    "withInsole": 244,
+    "gender": {
+     "F": 116,
+     "M": 82,
+     "U": 46
     }
    },
    "naboso": {
-    "products": 80,
-    "barefoot": 80,
-    "withInsole": 80,
+    "products": 79,
+    "barefoot": 79,
+    "withInsole": 79,
     "gender": {
      "F": 11,
-     "U": 69
+     "U": 68
     }
    },
    "pidilidi_cz": {
-    "products": 317,
+    "products": 316,
     "barefoot": 131,
     "withInsole": 88,
     "gender": {
      "F": 149,
-     "M": 96,
+     "M": 95,
      "U": 72
     }
    }
