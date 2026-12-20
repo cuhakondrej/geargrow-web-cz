@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="GearGrow pro e-shopy – víc objednávek dětských bot a oblečení i mimo sezónu">
-<meta property="og:description" content="Velikostní poradce u produktu a nabídky ve srovnávači GearGrow: rodič ví, jakou velikost bude dítě nosit v sezóně, a nakoupí i mimo ni. Pilot pro 5 e-shopů, první 3 měsíce zdarma.">
+<meta property="og:description" content="Velikostní poradce u produktu a nabídky ve srovnávači GearGrow: rodič ví, jakou velikost bude dítě nosit v sezóně, a nakoupí i mimo ni. Pilot pro 5 e-shopů: 60 dní zdarma.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
 <meta property="og:url" content="https://geargrow.cz/pro-obchody/">
@@ -31,7 +31,7 @@
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0c17dc50512742be99204d389310cdfb"}'></script><!-- End Cloudflare Web Analytics -->
 <title>GearGrow pro e-shopy – víc objednávek dětských bot a oblečení i mimo sezónu</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Velikostní poradce u produktu a nabídky ve srovnávači GearGrow: rodič ví, jakou velikost bude dítě nosit v sezóně, a nakoupí i mimo ni. Pilot pro 5 e-shopů, první 3 měsíce zdarma.">
+<meta name="description" content="Velikostní poradce u produktu a nabídky ve srovnávači GearGrow: rodič ví, jakou velikost bude dítě nosit v sezóně, a nakoupí i mimo ni. Pilot pro 5 e-shopů: 60 dní zdarma.">
 <script>
 /* A language picked with the flags (or in the offer bar) is remembered and wins. There is no automatic
    redirect by browser language: search engines and people opening a shared link must get the page they asked
@@ -280,6 +280,7 @@
   .price-list { margin: 0; padding-left: 1.1em; color: var(--band-muted); display: grid; gap: 3px; }
   .price-card p.pilot { color: var(--ink); background: var(--p-mint); border-radius: 10px; padding: 8px 10px; font-size: .92rem; }
   .pricing-note { margin-top: 14px; color: var(--band-muted); max-width: 80ch; }
+  .pricing-unsure, .author-note { margin-top: 14px; max-width: 80ch; color: var(--band-ink); }
   .roi { margin: -4px 0 14px; max-width: 80ch; font-weight: 600; color: var(--band-ink); }
   .pricing-feed { margin-top: 14px; max-width: 80ch; padding: 10px 14px; border-radius: 12px; background: var(--p-mint); color: var(--ink); }
   .offer-shot { margin: 8px 0 0; display: grid; gap: 6px; }
@@ -611,62 +612,69 @@
       <div class="pilot-box" id="pilot">
         <h2>60 dní zdarma na zkoušku</h2>
         <p class="pilot-offer"><strong>Pro prvních 5 zakládajících partnerů: 60 dní zdarma + trvalá sleva 25&nbsp;% z ceníku,
-          pokud se po pilotu rozhodnete pokračovat.</strong> Nasadíme ještě před lednovými výprodeji.</p>
+          pokud se po pilotu rozhodnete pokračovat.</strong> Nasadíme do 5 pracovních dnů od zaslání feedu.</p>
         <p>Pilot je zdarma včetně nasazení – výměnou za přístup k číslům z GA4 a krátkou referenci s logem, pokud poradce
           přinese výsledky. Po pilotu se nic automaticky neplatí. Sleva 25&nbsp;% se nesčítá se slevou pro e-shopy
           ve srovnávači GearGrow (platí výhodnější), s roční platbou ano.</p>
         <a class="btn plan-btn pilot-btn" href="#kontakt" data-plan="pilot">Chci místo v pilotu (zbývá 5 míst)</a>
         <p class="platforms"><strong>Napojení:</strong> jeden řádek kódu u produktu, vložení uděláme za vás. Funguje na
           Shoptetu, Shopify, WooCommerce, PrestaShopu, Upgates i na e-shopech na míru. Poradce při každém výpočtu pošle na náš server jen
-          anonymní počítadlo s klíčem vašeho obchodu, nic o dítěti ani o zákazníkovi; podle něj určujeme úroveň.</p>
+          anonymní počítadlo s klíčem vašeho obchodu, nic o dítěti ani o zákazníkovi; podle něj ověřujeme úroveň.</p>
       </div>
 
       <h2 class="pricing-title" id="cenik">Ceník velikostního poradce</h2>
-      <p class="roi">Při průměrné marži 500&nbsp;Kč na objednávce se Střední balíček ve srovnávači (1&nbsp;900&nbsp;Kč) zaplatí už
-        při 4 dokončených objednávkách měsíčně navíc; u kol nebo lyží s marží nad 1&nbsp;900&nbsp;Kč už po první.</p>
+      <p class="roi">Při průměrné marži 500&nbsp;Kč na objednávce se Střední balíček (2&nbsp;400&nbsp;Kč) zaplatí při 5 dokončených
+        objednávkách měsíčně navíc; u kol nebo lyží s marží nad 2&nbsp;400&nbsp;Kč už po první.</p>
       <div class="pricing">
         <div class="price-card">
           <span class="price-tag">Malý e-shop</span>
           <h3><span class="price">1&nbsp;200&nbsp;Kč</span> měsíčně</h3>
           <ul class="price-list">
-            <li>do 1&nbsp;000 výpočtů měsíčně</li>
+            <li>do 20&nbsp;000 návštěv měsíčně</li>
             <li>ruční tabulky velikostí až 3 značek nastavíme za vás</li>
             <li>nasazení zdarma</li>
           </ul>
-          <p class="pilot">E-shop ve srovnávači GearGrow: <strong>950&nbsp;Kč měsíčně</strong></p>
+          <p class="pilot">Pokud jste i ve srovnávači GearGrow: <strong>950&nbsp;Kč místo 1&nbsp;200&nbsp;Kč</strong></p>
           <a class="btn plan-btn" href="#kontakt" data-plan="maly">Chci ukázku pro svůj e-shop</a>
         </div>
         <div class="price-card featured">
           <span class="price-tag">Střední e-shop</span>
           <h3><span class="price">2&nbsp;400&nbsp;Kč</span> měsíčně</h3>
           <ul class="price-list">
-            <li>do 5&nbsp;000 výpočtů měsíčně</li>
+            <li>do 100&nbsp;000 návštěv měsíčně</li>
             <li>ruční tabulky velikostí až 20 značek nastavíme za vás</li>
             <li>nasazení zdarma</li>
           </ul>
-          <p class="pilot">E-shop ve srovnávači GearGrow: <strong>1&nbsp;900&nbsp;Kč měsíčně</strong></p>
+          <p class="pilot">Pokud jste i ve srovnávači GearGrow: <strong>1&nbsp;900&nbsp;Kč místo 2&nbsp;400&nbsp;Kč</strong></p>
           <a class="btn plan-btn" href="#kontakt" data-plan="stredny">Chci ukázku pro svůj e-shop</a>
         </div>
         <div class="price-card anchor">
           <span class="price-tag">Velký e-shop</span>
           <h3><span class="price">4&nbsp;600&nbsp;Kč</span> měsíčně</h3>
           <ul class="price-list">
-            <li>do 20&nbsp;000 výpočtů měsíčně</li>
+            <li>nad 100&nbsp;000 návštěv měsíčně</li>
             <li>ruční tabulky velikostí všech značek nastavíme za vás</li>
             <li>nasazení zdarma při roční platbě, při měsíční 4&nbsp;800&nbsp;Kč</li>
           </ul>
-          <p class="pilot">E-shop ve srovnávači GearGrow: <strong>3&nbsp;600&nbsp;Kč měsíčně</strong></p>
+          <p class="pilot">Pokud jste i ve srovnávači GearGrow: <strong>3&nbsp;600&nbsp;Kč místo 4&nbsp;600&nbsp;Kč</strong></p>
           <a class="btn plan-btn" href="#kontakt" data-plan="velky">Chci ukázku pro svůj e-shop</a>
         </div>
       </div>
+      <p class="pricing-unsure"><strong>Nevíte, kam patříte?</strong> <a href="#kontakt">Pošlete adresu e-shopu</a> a úroveň navrhneme.
+        Během pilotu ji ověříme na skutečných číslech.</p>
       <p class="pricing-feed"><strong>Délky stélek ve feedu = bez limitu značek.</strong> Pokud má váš XML feed u produktů
         délku stélky, nastavíme poradce z feedu pro neomezený počet značek; limit 3 / 20 značek platí jen pro ruční
         doplňování chybějících tabulek.</p>
-      <p class="pricing-note">Rozhoduje počet měsíčních výpočtů, počet produktů v katalogu neomezujeme. Ročně máte
+      <p class="pricing-note">Úroveň určuje měsíční návštěvnost e-shopu, u obchodů se širokým sortimentem jen návštěvy
+        dětských kategorií. Počet produktů v katalogu neomezujeme. Ročně máte
         2 měsíce zdarma (12&nbsp;000&nbsp;Kč, 24&nbsp;000&nbsp;Kč nebo 46&nbsp;000&nbsp;Kč; ve srovnávači 9&nbsp;500&nbsp;Kč,
-        19&nbsp;000&nbsp;Kč nebo 36&nbsp;000&nbsp;Kč). Když výpočty překročí limit dva měsíce po sobě, nabídneme vyšší úroveň,
-        nic se automaticky nedoúčtuje. Nabídky ve srovnávači GearGrow platíte jen provizí z prodeje (eHUB, Dognet nebo
+        19&nbsp;000&nbsp;Kč nebo 36&nbsp;000&nbsp;Kč). Úroveň průběžně ověřujeme anonymním počítadlem výpočtů. Při dlouhodobém překročení nabídneme vyšší,
+        nic nedoúčtujeme. Nabídky ve srovnávači GearGrow platíte jen provizí z prodeje (eHUB, Dognet nebo
         přímo); stačí produktový XML feed ve formátu Heureka nebo Google.</p>
+
+      <h2 class="pricing-title">Kdo za tím stojí</h2>
+      <p class="author-note">Poradce i srovnávač dělám já, Ondrej Čuhák, rodič a autor kalkulačky GearGrow. Ukázku, nasazení
+        i podporu řešíte přímo se mnou, na <a href="mailto:info@geargrow.sk">info@geargrow.sk</a>.</p>
 
       <div class="lead-box" id="kontakt">
         <h2>Chci ukázku pro svůj e-shop</h2>
