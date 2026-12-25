@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "currency": "CZK",
  "imgHosts": [
   "8a.pl",
@@ -21,7 +21,7 @@
   "coolboty": {
    "name": "CoolBoty.cz",
    "net": "ehub",
-   "products": 1510,
+   "products": 1511,
    "withInsole": 434
   },
   "naboso": {
@@ -33,7 +33,7 @@
   "olsakovi": {
    "name": "Olšákovi.cz",
    "net": "dognet",
-   "products": 4080,
+   "products": 4079,
    "withInsole": 0
   },
   "barefootboty": {
@@ -75,8 +75,8 @@
   "littleshoes_cz": {
    "name": "LittleShoes.cz",
    "net": "ehub",
-   "products": 1274,
-   "withInsole": 1258
+   "products": 1272,
+   "withInsole": 1256
   },
   "pepebike": {
    "name": "Pepebike.cz",
@@ -472,11 +472,11 @@
     }
    },
    "olsakovi": {
-    "products": 503,
+    "products": 502,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "F": 234,
+     "F": 233,
      "M": 255,
      "-": 14
     }
@@ -599,12 +599,12 @@
     }
    },
    "coolboty": {
-    "products": 308,
+    "products": 309,
     "barefoot": 16,
     "withInsole": 26,
     "gender": {
      "F": 106,
-     "M": 146,
+     "M": 147,
      "U": 1,
      "-": 55
     }
@@ -1048,11 +1048,11 @@
     }
    },
    "littleshoes_cz": {
-    "products": 528,
-    "barefoot": 528,
-    "withInsole": 528,
+    "products": 527,
+    "barefoot": 527,
+    "withInsole": 527,
     "gender": {
-     "F": 242,
+     "F": 241,
      "M": 188,
      "U": 98
     }
@@ -1328,12 +1328,12 @@
     }
    },
    "littleshoes_cz": {
-    "products": 250,
-    "barefoot": 250,
-    "withInsole": 250,
+    "products": 249,
+    "barefoot": 249,
+    "withInsole": 249,
     "gender": {
      "F": 117,
-     "M": 84,
+     "M": 83,
      "U": 49
     }
    },
