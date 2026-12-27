@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "currency": "CZK",
  "imgHosts": [
   "8a.pl",
@@ -21,7 +21,7 @@
   "coolboty": {
    "name": "CoolBoty.cz",
    "net": "ehub",
-   "products": 1292,
+   "products": 1515,
    "withInsole": 434
   },
   "naboso": {
@@ -33,7 +33,7 @@
   "olsakovi": {
    "name": "Olšákovi.cz",
    "net": "dognet",
-   "products": 4078,
+   "products": 4077,
    "withInsole": 0
   },
   "barefootboty": {
@@ -223,13 +223,13 @@
     }
    },
    "coolboty": {
-    "products": 124,
+    "products": 125,
     "barefoot": 0,
     "withInsole": 104,
     "gender": {
      "F": 9,
      "M": 19,
-     "-": 96
+     "-": 97
     }
    },
    "humanic_cz": {
@@ -599,14 +599,14 @@
     }
    },
    "coolboty": {
-    "products": 221,
-    "barefoot": 16,
+    "products": 313,
+    "barefoot": 19,
     "withInsole": 26,
     "gender": {
-     "F": 67,
-     "M": 99,
+     "F": 108,
+     "M": 147,
      "U": 1,
-     "-": 54
+     "-": 57
     }
    },
    "humanic_cz": {
@@ -863,13 +863,13 @@
     }
    },
    "coolboty": {
-    "products": 304,
+    "products": 342,
     "barefoot": 13,
     "withInsole": 86,
     "gender": {
-     "F": 73,
-     "M": 72,
-     "-": 159
+     "F": 95,
+     "M": 85,
+     "-": 162
     }
    },
    "humanic_cz": {
@@ -1016,14 +1016,14 @@
     }
    },
    "coolboty": {
-    "products": 460,
-    "barefoot": 78,
+    "products": 549,
+    "barefoot": 79,
     "withInsole": 128,
     "gender": {
-     "F": 61,
-     "M": 68,
+     "F": 87,
+     "M": 93,
      "U": 3,
-     "-": 328
+     "-": 366
     }
    },
    "humanic_cz": {
@@ -1185,12 +1185,12 @@
     }
    },
    "olsakovi": {
-    "products": 939,
+    "products": 938,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
      "F": 376,
-     "M": 555,
+     "M": 554,
      "-": 8
     }
    },
@@ -1296,12 +1296,12 @@
     }
    },
    "coolboty": {
-    "products": 149,
+    "products": 152,
     "barefoot": 13,
     "withInsole": 72,
     "gender": {
-     "F": 11,
-     "M": 19,
+     "F": 13,
+     "M": 20,
      "U": 2,
      "-": 117
     }
