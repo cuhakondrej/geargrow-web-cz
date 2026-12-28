@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "currency": "CZK",
  "imgHosts": [
   "8a.pl",
@@ -27,7 +27,7 @@
   "naboso": {
    "name": "NaBOSo.cz",
    "net": "ehub",
-   "products": 471,
+   "products": 470,
    "withInsole": 459
   },
   "olsakovi": {
@@ -69,7 +69,7 @@
   "pidilidi_cz": {
    "name": "Pidilidi.cz",
    "net": "ehub",
-   "products": 2013,
+   "products": 2011,
    "withInsole": 357
   },
   "littleshoes_cz": {
@@ -87,7 +87,7 @@
   "cstore": {
    "name": "C-store.cz",
    "net": "ehub",
-   "products": 151,
+   "products": 162,
    "withInsole": 0
   }
  },
@@ -131,11 +131,11 @@
   },
   "ciapka": {
    "cstore": {
-    "products": 18,
+    "products": 20,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "-": 18
+     "-": 20
     }
    },
    "kkboty": {
@@ -168,11 +168,11 @@
   },
   "ciapka_babatko": {
    "cstore": {
-    "products": 18,
+    "products": 20,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "-": 18
+     "-": 20
     }
    },
    "kkboty": {
@@ -447,11 +447,11 @@
     }
    },
    "cstore": {
-    "products": 56,
+    "products": 61,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "-": 56
+     "-": 61
     }
    },
    "kkboty": {
@@ -530,11 +530,11 @@
     }
    },
    "cstore": {
-    "products": 49,
+    "products": 52,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "-": 49
+     "-": 52
     }
    },
    "kkboty": {
@@ -576,13 +576,13 @@
     }
    },
    "naboso": {
-    "products": 8,
+    "products": 7,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
      "F": 2,
      "M": 1,
-     "U": 5
+     "U": 4
     }
    }
   },
@@ -647,12 +647,12 @@
     }
    },
    "pidilidi_cz": {
-    "products": 38,
-    "barefoot": 17,
+    "products": 36,
+    "barefoot": 16,
     "withInsole": 6,
     "gender": {
-     "F": 19,
-     "M": 17,
+     "F": 18,
+     "M": 16,
      "U": 2
     }
    }
@@ -1144,11 +1144,11 @@
     }
    },
    "cstore": {
-    "products": 3,
+    "products": 2,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
-     "-": 3
+     "-": 2
     }
    },
    "jozanek": {
