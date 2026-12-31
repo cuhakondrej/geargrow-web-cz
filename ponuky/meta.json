@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "currency": "CZK",
  "imgHosts": [
   "8a.pl",
@@ -15,7 +15,7 @@
   "kkboty": {
    "name": "KKboty.cz",
    "net": "dognet",
-   "products": 2331,
+   "products": 2330,
    "withInsole": 1650
   },
   "coolboty": {
@@ -27,8 +27,8 @@
   "naboso": {
    "name": "NaBOSo.cz",
    "net": "ehub",
-   "products": 471,
-   "withInsole": 460
+   "products": 472,
+   "withInsole": 461
   },
   "olsakovi": {
    "name": "Olšákovi.cz",
@@ -75,8 +75,8 @@
   "littleshoes_cz": {
    "name": "LittleShoes.cz",
    "net": "ehub",
-   "products": 1271,
-   "withInsole": 1256
+   "products": 1267,
+   "withInsole": 1252
   },
   "pepebike": {
    "name": "Pepebike.cz",
@@ -628,13 +628,13 @@
     }
    },
    "littleshoes_cz": {
-    "products": 123,
-    "barefoot": 123,
-    "withInsole": 123,
+    "products": 121,
+    "barefoot": 121,
+    "withInsole": 121,
     "gender": {
      "F": 58,
-     "M": 49,
-     "U": 16
+     "M": 48,
+     "U": 15
     }
    },
    "naboso": {
@@ -824,12 +824,12 @@
   },
   "rukavice": {
    "kkboty": {
-    "products": 18,
+    "products": 17,
     "barefoot": 0,
     "withInsole": 0,
     "gender": {
      "U": 1,
-     "-": 17
+     "-": 16
     }
    },
    "pidilidi_cz": {
@@ -904,13 +904,13 @@
     }
    },
    "naboso": {
-    "products": 55,
-    "barefoot": 55,
-    "withInsole": 55,
+    "products": 53,
+    "barefoot": 53,
+    "withInsole": 53,
     "gender": {
      "F": 11,
      "M": 1,
-     "U": 43
+     "U": 41
     }
    },
    "olsakovi": {
@@ -1048,23 +1048,23 @@
     }
    },
    "littleshoes_cz": {
-    "products": 528,
-    "barefoot": 528,
-    "withInsole": 528,
+    "products": 527,
+    "barefoot": 527,
+    "withInsole": 527,
     "gender": {
-     "F": 240,
+     "F": 239,
      "M": 190,
      "U": 98
     }
    },
    "naboso": {
-    "products": 234,
-    "barefoot": 234,
-    "withInsole": 234,
+    "products": 236,
+    "barefoot": 236,
+    "withInsole": 236,
     "gender": {
-     "F": 48,
+     "F": 49,
      "M": 17,
-     "U": 169
+     "U": 170
     }
    },
    "pidilidi_cz": {
@@ -1328,22 +1328,22 @@
     }
    },
    "littleshoes_cz": {
-    "products": 251,
-    "barefoot": 251,
-    "withInsole": 251,
+    "products": 250,
+    "barefoot": 250,
+    "withInsole": 250,
     "gender": {
      "F": 117,
-     "M": 84,
+     "M": 83,
      "U": 50
     }
    },
    "naboso": {
-    "products": 80,
-    "barefoot": 80,
-    "withInsole": 80,
+    "products": 81,
+    "barefoot": 81,
+    "withInsole": 81,
     "gender": {
      "F": 11,
-     "U": 69
+     "U": 70
     }
    },
    "pidilidi_cz": {
